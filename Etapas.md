@@ -4,3 +4,8 @@
 
 1. **Desenvolvimento**: Implementação do servidor utilizando Shell Script e Bash, com foco na automação e eficiência.
 2. **Integração**: Configuração das máquinas do NumbERS para se conectarem ao servidor, garantindo que todos os participantes possam acessar as funcionalidades.
+## Resultados Esperados
+
+- **Um Servidor Funcional**: Capaz de gerenciar contas de usuários e proporcionar acesso controlado aos recursos.
+- **Documentação Completa**: Instruções claras sobre como usar e manter o servidor, promovendo a autonomia dos usuários.
+- **Um Ambiente Colaborativo**: Facilitando a comunicação e o trabalho em equipe entre os membros do NumbERS.
